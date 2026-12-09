@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nebula Playground — 互動粒子星雲</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+
+  <div class="hud">
+    <header class="hud-header">
+      <div>
+        <h1>NEBULA PLAYGROUND</h1>
+        <p class="subtitle">移動滑鼠引導粒子 · 點擊產生超新星爆發 · 右鍵切換引力方向</p>
+      </div>
+      <span class="badge" id="fps-badge">60 FPS</span>
+    </header>
+
+    <div class="controls">
+      <div class="mode-group" role="group" aria-label="粒子模式">
+        <button class="btn active" data-mode="galaxy">🌌 星雲流體</button>
+        <button class="btn" data-mode="fireworks">🎆 霓虹煙火</button>
+        <button class="btn" data-mode="matrix">⚡ 磁力矩陣</button>
+      </div>
+
+      <div class="action-group">
+        <button class="btn icon-btn" id="sound-btn" title="切換點擊音效">🔇 音效：關</button>
+        <button class="btn icon-btn" id="clear-btn" title="重置畫布">✨ 重置</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
